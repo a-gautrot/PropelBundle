@@ -37,9 +37,7 @@
             <tag name="data_collector" template="@Propel/Collector/propel" id="propel"/>
         </service>
 
-        <service id="propel.twig.extension.syntax" class="%propel.twig.extension.syntax.class%">
-            <tag name="twig.extension"/>
-        </service>
+        <service id="propel.twig.extension.syntax" class="%propel.twig.extension.syntax.class%" autoconfigure="true"/>
 
         <service id="form.type_guesser.propel" class="%form.type_guesser.propel.class%">
             <tag name="form.type_guesser"/>

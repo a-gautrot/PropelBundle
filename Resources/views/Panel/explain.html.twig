@@ -1,14 +1,26 @@
-<table>
-    <tr>
-        {% for label in data[0]|keys %}
-            <th>{{ label }}</th>
-        {% endfor %}
-    </tr>
-    {% for row in data %}
+{% set rows = data|filter(row => row) %}
+
+{% if rows is empty %}
+    <div class="empty">
+        <p>No query explanation was returned.</p>
+    </div>
+{% else %}
+    <table>
+        <thead>
         <tr>
-            {% for item in row %}
-                <td>{{ item }}</td>
+            {% for label in rows|first|keys %}
+                <th scope="col">{{ label }}</th>
             {% endfor %}
         </tr>
-    {% endfor %}
-</table>
+        </thead>
+        <tbody>
+        {% for row in rows %}
+            <tr>
+                {% for item in row %}
+                    <td>{{ item }}</td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+{% endif %}

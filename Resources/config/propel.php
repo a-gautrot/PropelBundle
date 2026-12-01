@@ -41,7 +41,7 @@ return static function (ContainerConfigurator $container): void {
         ->tag('data_collector', ['template' => '@Propel/Collector/propel', 'id' => 'propel']);
 
     $services->set('propel.twig.extension.syntax', '%propel.twig.extension.syntax.class%')
-        ->tag('twig.extension');
+        ->autoconfigure();
 
     $services->set('form.type_guesser.propel', '%form.type_guesser.propel.class%')
         ->tag('form.type_guesser');
