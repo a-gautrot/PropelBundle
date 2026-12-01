@@ -62,25 +62,32 @@
   },
   "conflict": {
     "symfony/cache": "<5.4.52||>=6.0",
-    "symfony/clock": "<5.4||>=6.0",
+    "symfony/config": "<5.4.56||>=6.0",
     "symfony/error-handler": "<5.4||>=6.0",
     "symfony/event-dispatcher": "<5.4||>=6.0",
-    "symfony/filesystem": "<5.4||>=6.0",
+    "symfony/filesystem": "<5.4.56||>=6.0",
     "symfony/finder": "<5.4||>=6.0",
+    "symfony/framework-bundle": "<5.4.57||>=6.0",
+    "symfony/http-foundation": "<5.4.57||>=6.0",
+    "symfony/http-kernel": "<5.4.57||>=6.0",
     "symfony/options-resolver": "<5.4||>=6.0",
     "symfony/password-hasher": "<5.4||>=6.0",
     "symfony/property-access": "<5.4||>=6.0",
     "symfony/property-info": "<5.4||>=6.0",
-    "symfony/routing": "<5.4.53||>=6.0",
+    "symfony/routing": "<5.4.57||>=6.0",
+    "symfony/security-bundle": "<5.4.57||>=6.0",
+    "symfony/security-core": "<5.4.57||>=6.0",
     "symfony/security-csrf": "<5.4||>=6.0",
-    "symfony/security-guard": "<5.4||>=6.0",
-    "symfony/security-http": "<5.4.53||>=6.0",
+    "symfony/security-guard": "<5.4.57||>=6.0",
+    "symfony/security-http": "<5.4.57||>=6.0",
     "symfony/string": "<5.4||>=6.0",
     "symfony/translation": "<5.4.42||>=6.0",
     "symfony/twig-bridge": "<5.4.31||>=6.0",
     "symfony/twig-bundle": "<5.4||>=6.0",
+    "symfony/validator": "<5.4.56||>=6.0",
     "symfony/var-dumper": "<5.4||>=6.0",
-    "symfony/var-exporter": "<5.4.19||>=6.0"
+    "symfony/var-exporter": "<5.4.19||>=6.0",
+    "symfony/yaml": "<5.4.56||>=6.0"
   },
   "require-dev": {
     "ext-dom": "*",
@@ -101,7 +108,7 @@
     "symfony/twig-bridge": "5.4.*",
     "symfony/twig-bundle": "5.4.*",
     "symfony/web-profiler-bundle": "5.4.*",
-    "twig/twig": "<=3.19||^3.26"
+    "twig/twig": "<=3.19||^3.31"
   },
   "config": {
     "allow-plugins": {

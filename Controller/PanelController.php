@@ -88,7 +88,7 @@ class PanelController extends AbstractController
             while ($results[] = $dataFetcher->fetch(PDO::FETCH_ASSOC)) {
             }
         } catch (Exception $e) {
-            return new Response('<div class="error">This query cannot be explained.</div>');
+            return new Response('<p class="label status-error">This query cannot be explained.</p>');
         }
 
         return $this->render(
