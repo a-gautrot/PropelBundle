@@ -51,13 +51,13 @@
         "require": {
           "php": ">=8.0",
           "psr/log": "^1.0 || ^2.0 || ^3.0",
-          "symfony/config": "^8.1",
-          "symfony/console": "^8.1",
-          "symfony/filesystem": "^8.1",
-          "symfony/finder": "^8.1",
-          "symfony/translation": "^8.1",
-          "symfony/validator": "^8.1",
-          "symfony/yaml": "^8.1"
+          "symfony/config": "8.2.*",
+          "symfony/console": "8.2.*",
+          "symfony/filesystem": "8.2.*",
+          "symfony/finder": "8.2.*",
+          "symfony/translation": "8.2.*",
+          "symfony/validator": "8.2.*",
+          "symfony/yaml": "8.2.*"
         },
         "autoload": {
           "psr-4": {
@@ -76,39 +76,47 @@
     "ext-simplexml": "*",
     "propel/propel": "~2.0",
     "psr/log": "^3.0",
-    "symfony/config": "^8.1",
-    "symfony/console": "^8.1",
-    "symfony/dependency-injection": "^8.1",
-    "symfony/framework-bundle": "^8.1",
-    "symfony/http-foundation": "^8.1",
-    "symfony/http-kernel": "^8.1",
+    "symfony/config": "8.2.*",
+    "symfony/console": "8.2.*",
+    "symfony/dependency-injection": "8.2.*",
+    "symfony/framework-bundle": "8.2.*",
+    "symfony/http-foundation": "8.2.*",
+    "symfony/http-kernel": "8.2.*",
     "symfony/polyfill-php85": "^1.33",
     "symfony/polyfill-php86": "^1.34",
-    "symfony/security-bundle": "^8.1",
-    "symfony/security-core": "^8.1",
-    "symfony/validator": "^8.1",
-    "symfony/yaml": "^8.1"
+    "symfony/security-bundle": "8.2.*",
+    "symfony/security-core": "8.2.*",
+    "symfony/validator": "8.2.*",
+    "symfony/yaml": "8.2.*"
   },
   "conflict": {
-    "symfony/cache": "<8.1||>=9.0",
-    "symfony/clock": "<8.1||>=9.0",
-    "symfony/error-handler": "<8.1||>=9.0",
-    "symfony/event-dispatcher": "<8.1||>=9.0",
-    "symfony/filesystem": "<8.1||>=9.0",
-    "symfony/finder": "<8.1||>=9.0",
-    "symfony/options-resolver": "<8.1||>=9.0",
-    "symfony/password-hasher": "<8.1||>=9.0",
-    "symfony/property-access": "<8.1||>=9.0",
-    "symfony/property-info": "<8.1||>=9.0",
-    "symfony/routing": "<8.1||>=9.0",
-    "symfony/security-csrf": "<8.1||>=9.0",
-    "symfony/security-http": "<8.1||>=9.0",
-    "symfony/string": "<8.1||>=9.0",
-    "symfony/translation": "<8.1||>=9.0",
-    "symfony/twig-bridge": "<8.1||>=9.0",
-    "symfony/twig-bundle": "<8.1||>=9.0",
-    "symfony/var-dumper": "<8.1||>=9.0",
-    "symfony/var-exporter": "<8.1||>=9.0"
+    "symfony/cache": "<8.2||>=9.0",
+    "symfony/clock": "<8.2||>=9.0",
+    "symfony/config": "<8.2||>=9.0",
+    "symfony/error-handler": "<8.2||>=9.0",
+    "symfony/event-dispatcher": "<8.2||>=9.0",
+    "symfony/filesystem": "<8.2||>=9.0",
+    "symfony/finder": "<8.2||>=9.0",
+    "symfony/framework-bundle": "<8.2||>=9.0",
+    "symfony/http-foundation": "<8.2||>=9.0",
+    "symfony/http-kernel": "<8.2||>=9.0",
+    "symfony/options-resolver": "<8.2||>=9.0",
+    "symfony/password-hasher": "<8.2||>=9.0",
+    "symfony/property-access": "<8.2||>=9.0",
+    "symfony/property-info": "<8.2||>=9.0",
+    "symfony/routing": "<8.2||>=9.0",
+    "symfony/security-core": "<8.2||>=9.0",
+    "symfony/security-csrf": "<8.2||>=9.0",
+    "symfony/security-http": "<8.2||>=9.0",
+    "symfony/string": "<8.2||>=9.0",
+    "symfony/translation": "<8.2||>=9.0",
+    "symfony/twig-bridge": "<8.2||>=9.0",
+    "symfony/twig-bundle": "<8.2||>=9.0",
+    "symfony/validator": "<8.2||>=9.0",
+    "symfony/var-dumper": "<8.2||>=9.0",
+    "symfony/var-exporter": "<8.2||>=9.0",
+    "symfony/web-profiler-bundle": "<8.2||>=9.0",
+    "symfony/yaml": "<8.2||>=9.0"
   },
   "require-dev": {
     "ext-dom": "*",
@@ -120,14 +128,14 @@
     "phpstan/phpstan": "^2.0",
     "phpstan/phpstan-deprecation-rules": "^2.0",
     "phpstan/phpstan-symfony": "^2.0",
-    "phpunit/phpunit": ">=13.1.6",
+    "phpunit/phpunit": ">=13.4.4",
     "psalm/phar": "^6.0",
     "rector/rector": "^2.8",
     "squizlabs/php_codesniffer": "^4.0.1",
-    "symfony/form": "^8.1",
-    "symfony/stopwatch": "^8.1",
-    "symfony/web-profiler-bundle": "^8.1",
-    "twig/twig": "^3.26"
+    "symfony/form": "8.2.*",
+    "symfony/stopwatch": "8.2.*",
+    "symfony/web-profiler-bundle": "8.2.*",
+    "twig/twig": "^3.31"
   },
   "config": {
     "allow-plugins": {
@@ -136,7 +144,7 @@
   },
   "extra": {
     "symfony": {
-      "require": "8.1.*"
+      "require": "8.2.*"
     },
     "branch-alias": {
       "dev-main": "7.1.x-dev"

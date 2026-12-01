@@ -1,18 +1,16 @@
 <h2>Propel configuration</h2>
 
-<table summary="Current Propel configuration">
-    <thead>
-    </thead>
+<table>
     <tbody>
     <tr>
-        <th>Propel version</th>
+        <th scope="row">Propel version</th>
         <td>{{ propel_version }}</td>
     </tr>
     <tr>
-        <th>Default connection</th>
+        <th scope="row">Default connection</th>
         <td>{{ configuration.runtime.defaultConnection }}</td>
     <tr>
-        <th>Logging</th>
+        <th scope="row">Logging</th>
         <td>{{ logging ? 'enabled' : 'disabled' }}</td>
     </tr>
     </tbody>
@@ -20,17 +18,17 @@
 
 <h2>Propel connections</h2>
 
-<table summary="Current Propel connections">
+<table>
     <thead>
     <tr>
-        <th>Connection name</th>
-        <th colspan="2" style="text-align: center;">Configuration parameters</th>
+        <th class="key" scope="col">Connection name</th>
+        <th colspan="2" class="text-center" scope="col">Configuration parameters</th>
     </tr>
     </thead>
-    <tbody>
     {% for name, config in configuration.database.connections %}
+    <tbody>
         <tr>
-            <th rowspan="5" style="vertical-align: top;">
+            <th rowspan="5" scope="rowgroup">
                 {{ name }}
             </th>
             <th>Adapter</th>
@@ -64,6 +62,6 @@
                 </ul>
             </td>
         </tr>
-    {% endfor %}
     </tbody>
+    {% endfor %}
 </table>
