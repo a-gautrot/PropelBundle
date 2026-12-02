@@ -48,7 +48,7 @@ defaults:
     shell: bash
 
 env:
-  SYMFONY_REQUIRE: '8.1.*'
+  SYMFONY_REQUIRE: '8.2.*'
 
 jobs:
   test:
