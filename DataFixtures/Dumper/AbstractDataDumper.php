@@ -194,7 +194,7 @@ abstract class AbstractDataDumper extends AbstractDataHandler implements DataDum
                             }
 
                             if ($column->getType() === PropelTypes::OBJECT && is_string($columnValue)) {
-                                $values[$col] = unserialize($columnValue);
+                                $values[$col] = $this->formatSerializedObject($columnValue);
                             }
                         }
 
@@ -209,6 +209,16 @@ abstract class AbstractDataDumper extends AbstractDataHandler implements DataDum
         }
 
         return $dumpData;
+    }
+
+    /**
+     * Formats an OBJECT column while keeping the stored serialization opaque.
+     * @param string $value
+     * @return mixed
+     */
+    protected function formatSerializedObject(string $value): mixed
+    {
+        return $value;
     }
 
     /**

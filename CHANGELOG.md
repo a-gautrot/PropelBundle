@@ -25,8 +25,7 @@
 
 ### 6.1.0.1
 
-* Fixed a potential SQL injection in AbstractDataDumper
-  ([AIKIDO](https://app.aikido.dev/issues/45323423/detail?status=closed))
+* Fixed a potential SQL injection in AbstractDataDumper ([AIKIDO](https://app.aikido.dev/issues/45323423/detail))
 * Fixed font color in Symfony Profiler
 
 ### 6.1.0.2
@@ -56,3 +55,12 @@
 
 * Added support for Microsoft SQL Server and Oracle
 * Added support for PHP 8.6
+
+### 6.1.1.2
+
+* Updated `composer.json`
+* Updated its Web Profiler views
+    * Mutualized its page with the other pages
+    * Updated logo to an SVG format
+    * Added a list of behavior used with Propel on its profiler
+* Fixed a RCE case with `unserialize` ([AIKIDO](https://app.aikido.dev/issues/45986784/detail))
