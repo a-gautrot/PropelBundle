@@ -65,3 +65,26 @@
     </tbody>
     {% endfor %}
 </table>
+
+{% if behaviors is not empty %}
+    <h2>Propel behavior extensions</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th scope="col">Behavior name</th>
+            <th scope="col">Class</th>
+            <th scope="col">Composer package</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for behavior in behaviors %}
+            <tr>
+                <th scope="row">{{ behavior.name }}</th>
+                <td>{{ behavior.class }}</td>
+                <td>{{ behavior.package }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+{% endif %}
