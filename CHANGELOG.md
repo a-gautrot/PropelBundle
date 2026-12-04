@@ -6,6 +6,7 @@
 
 * [6.1.1](#611)
     * [6.1.1.1](#6111)
+    * [6.1.1.2](#6112)
 * [6.1.0](#610)
     * [6.1.0.1](#6101)
     * [6.1.0.2](#6102)
@@ -60,7 +61,7 @@
 
 * Updated `composer.json`
 * Updated its Web Profiler views
-    * Mutualized its page with the other pages
+    * Mutualized its view with the other views
     * Updated logo to an SVG format
     * Added a list of behavior used with Propel on its profiler
 * Fixed a RCE case with `unserialize` ([AIKIDO](https://app.aikido.dev/issues/45986784/detail))
