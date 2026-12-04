@@ -6,6 +6,7 @@
 
 * [7.1.1](#711)
     * [7.1.1.1](#7111)
+    * [7.1.1.2](#7112)
 * [7.1.0](#710)
     * [7.1.0.1](#7101)
     * [7.1.0.2](#7102)
@@ -59,3 +60,12 @@
 
 * Added support for Microsoft SQL Server and Oracle
 * Added support for PHP 8.6
+
+### 7.1.1.2
+
+* Updated `composer.json`
+* Updated its Web Profiler views
+    * Mutualized its view with the other views
+    * Updated logo to an SVG format
+    * Added a list of behavior used with Propel on its profiler
+* Fixed a RCE case with `unserialize` ([AIKIDO](https://app.aikido.dev/issues/45986784/detail))
