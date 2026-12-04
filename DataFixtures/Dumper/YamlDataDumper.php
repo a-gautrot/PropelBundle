@@ -11,6 +11,7 @@
 namespace Propel\Bundle\PropelBundle\DataFixtures\Dumper;
 
 use Override;
+use Symfony\Component\Yaml\Tag\TaggedValue;
 use Symfony\Component\Yaml\Yaml;
 
 /**
@@ -22,6 +23,16 @@ use Symfony\Component\Yaml\Yaml;
  */
 class YamlDataDumper extends AbstractDataDumper
 {
+    /**
+     * @param string $value
+     * @return TaggedValue
+     */
+    #[Override]
+    protected function formatSerializedObject(string $value): TaggedValue
+    {
+        return new TaggedValue('php/object', $value);
+    }
+
     /**
      * @param array<string, array<string, array<string, mixed>>> $data
      * @return string

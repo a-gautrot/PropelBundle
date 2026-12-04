@@ -14,6 +14,8 @@ use Exception;
 use InvalidArgumentException;
 use PDO;
 use Propel\Bundle\PropelBundle\DataCollector\PropelDataCollector;
+use Propel\Generator\Config\QuickGeneratorConfig;
+use Propel\Generator\Exception\BuildException;
 use Propel\Runtime\Propel;
 use RuntimeException;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
@@ -35,12 +37,28 @@ class PanelController extends AbstractController
      */
     public function configurationAction(): Response
     {
+        /** @var array{paths?: array{composerDir?: string|null}} $configuration */
+        $configuration = $this->getParameter('propel.configuration');
+        $composerDir = $configuration['paths']['composerDir'] ?? $this->getParameter('kernel.project_dir');
+        $generatorConfig = new QuickGeneratorConfig([
+            'propel' => [
+                'paths' => ['composerDir' => $composerDir],
+            ],
+        ]);
+
+        try {
+            $behaviors = $generatorConfig->getBehaviorLocator()->getBehaviors();
+        } catch (BuildException $e) {
+            $behaviors = [];
+        }
+
         return $this->render(
             '@Propel/Panel/configuration.html.twig',
             [
                 'propel_version' => Propel::VERSION,
-                'configuration' => $this->getParameter('propel.configuration'),
+                'configuration' => $configuration,
                 'logging' => $this->getParameter('propel.logging'),
+                'behaviors' => $behaviors,
             ]
         );
     }
